@@ -16,6 +16,8 @@ Sprite ideas:
 
 Winning:
 - Endless, try to beat high score (save player information)
+
+Pixel "size" for sprite: 32 x 32 squares
 Losing: 
 - Die
 
